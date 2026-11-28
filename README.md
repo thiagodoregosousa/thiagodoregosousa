@@ -24,11 +24,15 @@ I believe in open source: I publish my research code and enjoy contributing to o
   Thesis: *Modelos combinados AR-GARCH governados por distribuições estáveis* (AR-GARCH models driven by stable distributions)
 - **BSc in Mathematics** and **BSc in Statistics**, University of Brasília (2010)
 
+### Open-source contributions
+- **wolfSSL** — [fix `test_client_nofail()` ignoring the CA/cert/key callback settings](https://github.com/wolfSSL/wolfssl/pull/11388) (merged Nov 2026)
+- **Dieharder** — [use the symmetrized distance for the KS dmax in `kstest()`](https://github.com/eddelbuettel/dieharder/pull/29) (merged Nov 2026)
+
 ## Code
 
 All repositories: [github.com/thiagodoregosousa](https://github.com/thiagodoregosousa)
 
-**R packages **
+**R packages**
 
 - [**GEVStableGarch (on CRAN)**](https://CRAN.R-project.org/package=GEVStableGarch) — ARMA-GARCH and ARMA-APARCH models with stable, GEV and GAt innovations: estimation, simulation, forecasting and Value-at-Risk. [docs](https://thiagodoregosousa.github.io/GEVStableGarch/) · [source](https://github.com/thiagodoregosousa/GEVStableGarch)
 - [**bgev (on CRAN)**](https://CRAN.R-project.org/package=bgev) — bimodal GEV distribution: density, distribution function, quantiles, random variates and MLE. [docs](https://thiagodoregosousa.github.io/bgev/) · [source](https://github.com/thiagodoregosousa/bgev)
