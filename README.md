@@ -51,17 +51,17 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=1OgCOsQA
 
 ### Statistics
 
-- Davis, Sousa, Klüppelberg. *Indirect inference for time series using the empirical characteristic function and control variates.* J. Time Series Analysis 42 (2021).
-- Sousa, Stelzer. *Moment-based estimation for the multivariate COGARCH(1,1) process.* Scand. J. Statistics 49 (2022).
-- Sousa, Haug, Klüppelberg. *Indirect inference for Lévy-driven continuous-time GARCH models.* Scand. J. Statistics 46 (2019).
-- Otiniano, Oliveira, Matsushita, Sousa. *Modeling multimodal bivariate extreme values: theory, estimation, and applications.* Commun. Nonlinear Sci. Numer. Simul. (2026).
+- R. A. Davis, T. do Rêgo Sousa, C. Klüppelberg. *Indirect inference for time series using the empirical characteristic function and control variates.* J. Time Series Analysis 42 (2021).
+- T. do Rêgo Sousa, R. Stelzer. *Moment-based estimation for the multivariate COGARCH(1,1) process.* Scand. J. Statistics 49 (2022).
+- T. do Rêgo Sousa, S. Haug, C. Klüppelberg. *Indirect inference for Lévy-driven continuous-time GARCH models.* Scand. J. Statistics 46 (2019).
+- C. E. G. Otiniano, Y. L. S. de Oliveira, R. Y. Matsushita, T. do Rêgo Sousa. *Modeling multimodal bivariate extreme values: theory, estimation, and applications.* Commun. Nonlinear Sci. Numer. Simul. (2026).
 
 
 ### Cryptography
 
-- Assis, Sousa. *Matrix polynomial attack on the Megrelishvili key exchange protocol.* IACR Communications in Cryptology 2(4) (2026).
-- Lagrota, Neto, Sousa, Maia. *Optimizing ML-KEM with OpenMP: a multilevel parallelization study.* SBSeg (2026).
-- Sousa, Neto. *Lattice basis reduction attack on matrix NTRU.* SBSeg (2024). 🏆 Best full paper in Cryptography.
+- Assis, T. do Rêgo Sousa. *Matrix polynomial attack on the Megrelishvili key exchange protocol.* IACR Communications in Cryptology 2(4) (2026).
+- V. Lagrota, T. S. Neto, T. do Rêgo Sousa, F. Maia. *Optimizing ML-KEM with OpenMP: a multilevel parallelization study.* SBSeg (2026).
+- T. do Rêgo Sousa, T. S. Neto. *Lattice basis reduction attack on matrix NTRU.* SBSeg (2024). Best full paper in Cryptography.
 
 
 ## Awards
