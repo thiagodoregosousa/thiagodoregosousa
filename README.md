@@ -74,6 +74,10 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=1OgCOsQA
 - Referee: Journal of Internet Services and Applications; Journal of Econometrics - 2018
 - Referee: SBSEG 2024 - Current
 
+## Hobbies
+
+Music is one of my serious hobbies. I just released my first album, [**As plantas da mamãe**](https://thiagodoregosousa.github.io), which connects Brazilian music with jazz and nature.
+
 ## Languages
 
 Portuguese, English, German
