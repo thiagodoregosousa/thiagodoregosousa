@@ -84,4 +84,4 @@ Anonymization, post-quantum cryptography, random number generator testing, stabl
 
 ## Hobbies 🎸
 
-Music is one of my serious hobbies. I just released my first album, [**As plantas da mamãe**](https://thiagodoregosousa.github.io), which connects Brazilian music with jazz and nature.
+Music is one of my serious hobbies. I just released my first album, [**As plantas da mamãe**](https://thiagodoregosousa.github.io/guitarrathiago/), which connects Brazilian music with jazz and nature.
